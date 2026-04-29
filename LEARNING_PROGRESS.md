@@ -10,7 +10,7 @@
 
 | Phase | Name | Status | Completed On | Notes |
 |-------|------|--------|--------------|-------|
-| 00 | Setup & Tooling | ⬜ Not Started | — | |
+| 00 | Setup & Tooling | 🟨 In Progress | — | Lesson 01: Dev Environment ✅ |
 | 01 | Math Foundations | ⬜ Not Started | — | |
 | 02 | ML Fundamentals | ⬜ Not Started | — | |
 | 03 | Deep Learning Core | ⬜ Not Started | — | |
