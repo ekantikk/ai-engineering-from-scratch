@@ -54,4 +54,25 @@ git log --oneline
 2. Find which phase/lesson you last completed
 3. Open this folder and continue from there
 
+## 🧭 Interactive Lesson Reader
+
+You can read lessons interactively with the script below:
+
+```bash
+cd ~/ai-engineering-from-scratch
+python scripts/interactive_lesson_reader.py
+```
+
+If you want to open a specific lesson directly:
+
+```bash
+python scripts/interactive_lesson_reader.py phases/00-setup-and-tooling/02-git-and-collaboration
+```
+
+Use the following keys while reading:
+- `Enter` → next section
+- `b` or `p` → previous section
+- `s` → show table of contents
+- `q` → quit
+
 Good luck! 🚀
